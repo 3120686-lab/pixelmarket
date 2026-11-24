@@ -1,0 +1,21 @@
+<article class="card">
+  <img class="product-image" [src]="item.imageUrl" [alt]="item.name" width="273" height="170">
+  <h3>{{ item.name }}</h3>
+  <div class="details">
+    <div>
+      <p class="category">{{ item.category }}</p>
+      <div class="rating" role="img" [attr.aria-label]="'Rating: ' + item.rating + ' out of 5'">
+        <img *ngFor="let star of stars" src="assets/icons/star.svg" alt="" width="13" height="13" [class.empty]="star > item.rating">
+      </div>
+      <strong>{{ item.price | currency:'USD':'symbol':'1.0-2' }}</strong>
+    </div>
+    <button class="add" type="button" (click)="add()" [disabled]="isAdded">
+      {{ isAdded ? 'In Cart ✓' : 'Add to Cart' }}
+    </button>
+  </div>
+  <div class="quantity" role="group" [attr.aria-label]="'Quantity for ' + item.name">
+    <button type="button" aria-label="Decrease quantity" (click)="changeQuantity(-1)" [disabled]="quantity <= 1 || isAdded">−</button>
+    <span aria-live="polite">{{ quantity }}</span>
+    <button type="button" aria-label="Increase quantity" (click)="changeQuantity(1)" [disabled]="quantity >= 99 || isAdded">+</button>
+  </div>
+</article>

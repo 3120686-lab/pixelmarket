@@ -1,0 +1,17 @@
+<div class="page">
+  <app-header [cartCount]="cartCount"></app-header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Digital products for modern creators</h1>
+      <p>Discover high-quality digital products for designers,<br class="desktop-break"> creators, and modern teams.</p>
+      <a class="button" href="#products">Explore Products</a>
+    </section>
+    <app-product-list (addToCart)="onAddToCart($event)"></app-product-list>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Everything you need to create better digital products.</h2>
+      <p>Explore curated digital products made for modern creators and teams.</p>
+      <a class="button small" href="#products">Browse Products</a>
+    </section>
+  </main>
+  <p class="notice" role="status" aria-live="polite" *ngIf="cartCount > 0">Items in cart: {{ cartCount }}. Demo catalog — checkout is not available.</p>
+</div>

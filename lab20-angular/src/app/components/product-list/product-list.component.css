@@ -1,0 +1,1 @@
+h2{font-size:24px;font-weight:600;letter-spacing:-.6px;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}section{scroll-margin-top:24px}@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}@media(max-width:560px){.grid{grid-template-columns:1fr}}

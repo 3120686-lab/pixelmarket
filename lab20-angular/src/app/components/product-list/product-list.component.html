@@ -1,0 +1,10 @@
+<section id="products" aria-labelledby="products-title">
+  <h2 id="products-title">Popular Products</h2>
+  <div class="grid">
+    <app-product-card
+      *ngFor="let dataItem of products; trackBy: trackById"
+      [item]="dataItem"
+      (addToCart)="addToCart.emit($event)">
+    </app-product-card>
+  </div>
+</section>
