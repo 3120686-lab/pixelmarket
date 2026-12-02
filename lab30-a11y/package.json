@@ -1,0 +1,27 @@
+{
+  "name": "pixelmarket-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test store/cartSlice.test.js",
+    "verify:rendering": "node scripts/verify-rendering.mjs",
+    "audit:a11y": "node tests/audit.mjs"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "bootstrap": "^5.3.9",
+    "next": "16.4.6",
+    "prop-types": "^15.8.1",
+    "react": "19.3.0",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "19.3.0",
+    "react-redux": "^9.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}

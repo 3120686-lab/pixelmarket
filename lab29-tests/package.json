@@ -1,0 +1,32 @@
+{
+  "name": "pixelmarket-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "jest --runInBand",
+    "verify:rendering": "node scripts/verify-rendering.mjs",
+    "test:unit": "jest --runInBand",
+    "test:e2e": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "bootstrap": "^5.3.9",
+    "next": "16.4.6",
+    "prop-types": "^15.8.1",
+    "react": "19.3.0",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "19.3.0",
+    "react-redux": "^9.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2"
+  }
+}

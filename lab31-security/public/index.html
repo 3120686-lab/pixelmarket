@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product reviews | PixelMarket</title>
+  <link rel="stylesheet" href="/reviews.css">
+  <script src="/reviews.js" defer></script>
+</head>
+<body>
+  <header>PixelMarket</header>
+  <main>
+    <h1>Product reviews</h1>
+    <label for="product">Product</label>
+    <select id="product" required disabled></select>
+    <form>
+      <label for="review">Your review</label>
+      <textarea id="review" required maxlength="500" rows="4"></textarea>
+      <button disabled>Publish review</button>
+    </form>
+    <p role="status" id="status"></p>
+    <h2>Recent reviews</h2>
+    <ul id="reviews"></ul>
+  </main>
+</body>
+</html>
