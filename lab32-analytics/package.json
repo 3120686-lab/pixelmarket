@@ -1,0 +1,36 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1",
+    "helmet": "^8.3.0",
+    "sanitize-html": "^2.18.2"
+  },
+  "name": "pixelmarket-api",
+  "version": "1.0.0",
+  "description": "PixelMarket products REST API with Express and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "dev:local": "node scripts/local-server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "test:postman": "node scripts/run-collection.js",
+    "seed": "node scripts/seed.js",
+    "build:client": "npm --prefix client run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.4.0",
+    "newman": "^6.2.3",
+    "newman-reporter-htmlextra": "^1.23.1",
+    "nodemon": "^3.1.14"
+  }
+}
